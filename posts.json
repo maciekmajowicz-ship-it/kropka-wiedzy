@@ -628,5 +628,17 @@
     "tytul": "OpenAI kontra Apple w sądzie",
     "tekst": "OpenAI złożyło w federalnym sądzie w Kalifornii **pozew wzajemny przeciwko Apple**. Twórca ChatGPT zarzuca producentowi iPhone’a m.in. **kradzież tajemnic handlowych** oraz naciskanie na dostawców, by nie pracowali przy sprzęcie OpenAI. Apple odrzuca zarzuty i nazywa je próbą odwrócenia uwagi od własnego pozwu.\n\nTo odpowiedź na sprawę z **lipca 2026 r.**, gdy Apple oskarżyło OpenAI i dwóch swoich byłych pracowników o wykorzystanie poufnych informacji. OpenAI pracuje nad **własnymi urządzeniami z AI**.",
     "zrodlo": "TVN24, CNN, Rzeczpospolita"
+  },
+  {
+    "id": 62,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-11-29",
+    "zdjecie": "los angeles coast city",
+    "emoji": "🌎",
+    "zajawka": "Ziemia zatrzęsła się pod *Los Angeles* – najmocniej od *12 lat*",
+    "tytul": "Trzęsienie ziemi pod Los Angeles",
+    "tekst": "W sobotę rano czasu lokalnego południową Kalifornię nawiedziło **trzęsienie ziemi o magnitudzie 5,0**. Według służby geologicznej USGS epicentrum leżało przy wybrzeżu, kilka kilometrów od Manhattan Beach. To **najsilniejszy wstrząs w rejonie Los Angeles od 2014 roku**. Na lotnisku LAX spadły panele sufitowe.\n\nPotem przyszło **ponad 40 wstrząsów wtórnych**, najsilniejszy o magnitudzie 4,5. Poważnych zniszczeń nie zgłoszono – skończyło się głównie na pękniętych szybach i towarach zrzuconych ze sklepowych półek.",
+    "zrodlo": "RMF FM, TVN24"
   }
 ]

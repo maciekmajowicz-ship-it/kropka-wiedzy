@@ -640,5 +640,17 @@
     "tytul": "Trzęsienie ziemi pod Los Angeles",
     "tekst": "W sobotę rano czasu lokalnego południową Kalifornię nawiedziło **trzęsienie ziemi o magnitudzie 5,0**. Według służby geologicznej USGS epicentrum leżało przy wybrzeżu, kilka kilometrów od Manhattan Beach. To **najsilniejszy wstrząs w rejonie Los Angeles od 2014 roku**. Na lotnisku LAX spadły panele sufitowe.\n\nPotem przyszło **ponad 40 wstrząsów wtórnych**, najsilniejszy o magnitudzie 4,5. Poważnych zniszczeń nie zgłoszono – skończyło się głównie na pękniętych szybach i towarach zrzuconych ze sklepowych półek.",
     "zrodlo": "RMF FM, TVN24"
+  },
+  {
+    "id": 63,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-11-29",
+    "zdjecie": "portable toilet construction site",
+    "emoji": "🚽",
+    "zajawka": "Ukradli z budowy *dwie przenośne toalety* – wpadli po kilku tygodniach",
+    "tytul": "Kradzież przenośnych toalet",
+    "tekst": "Według policji z Lipska 52-letni mężczyzna wypatrzył **kabinę sanitarną** na placu budowy w gminie Ciepielów (Mazowsze), gdy odwiedzał rodzinę. Pod koniec sierpnia wrócił po zmroku busem z 28-letnią partnerką i załadował toaletę, a w drodze powrotnej zabrał **drugą kabinę**.\n\nMężczyzna sprzedał łup, a część pieniędzy przekazał partnerce na zakupy. Policja ustaliła tożsamość pary i 24 listopada oboje zostali zatrzymani. Usłyszeli po **dwa zarzuty kradzieży**, straty oszacowano na **8 tys. zł**. Grozi im do 5 lat więzienia.",
+    "zrodlo": "TVN24, Polsat News"
   }
 ]

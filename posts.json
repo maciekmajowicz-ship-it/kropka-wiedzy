@@ -676,5 +676,17 @@
     "tytul": "Szóstka w Lotto za 27 mln zł",
     "tekst": "W sobotnim losowaniu Lotto (28 listopada) tylko **jeden gracz** trafił wszystkie sześć liczb: 10, 11, 20, 25, 29 i 37. Jego wygrana to dokładnie **27 671 458,10 zł**. Od tej kwoty zostanie potrącony 10-procentowy podatek, czyli **około 2,8 mln zł**.\n\nPo rozbiciu kumulacji pula wraca do poziomu wyjściowego – w najbliższym losowaniu, we wtorek 1 grudnia, do wygrania będą **3 mln zł**. Zakład w Lotto kosztuje obecnie 5 zł, a losowania odbywają się we wtorki, czwartki i soboty.",
     "zrodlo": "Polsat News, RMF24"
+  },
+  {
+    "id": 66,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-11-30",
+    "zdjecie": "airplane cockpit sky",
+    "emoji": "✈️",
+    "zajawka": "Samolot z *189 pasażerami* zawrócił przez *paszport pilota*",
+    "tytul": "Pilot z niewłaściwym paszportem",
+    "tekst": "W niedzielę samolot **Azerbaijan Airlines** lecący z Baku do Tel Awiwu nie dostał zgody na wlot do Izraela i wrócił do Azerbejdżanu. Według portalu Ynet powodem było to, że jeden z pilotów miał **obywatelstwo Tunezji**. Na pokładzie było **189 pasażerów**.\n\nIzrael zaostrzył przepisy po wrześniowym ataku drugiego pilota na kapitana w samolocie flydubai. Do lotów do Tel Awiwu nie mogą trafiać członkowie załóg z **ok. 30 państw** bez stosunków dyplomatycznych z Izraelem. Okoliczności zdarzenia są wyjaśniane.",
+    "zrodlo": "TVN24, RMF FM"
   }
 ]

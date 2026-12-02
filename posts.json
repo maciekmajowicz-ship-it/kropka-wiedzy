@@ -863,5 +863,17 @@
     "tytul": "Barbórka na liście UNESCO",
     "tekst": "Tradycje związane z **Barbórką**, czyli świętem górników obchodzonym 4 grudnia, trafiły na Listę Reprezentatywną Niematerialnego Dziedzictwa Kulturowego Ludzkości UNESCO. Decyzję podjął komitet obradujący w chińskim Xiamen. Wniosek złożyły wspólnie **Polska, Austria i Luksemburg**.\n\nWpis obejmuje m.in. parady w mundurach górniczych, orkiestry dęte i obrzęd skoku przez skórę. W Polsce te zwyczaje żyją na Śląsku, w Bochni, Wieliczce i Tarnowskich Górach. To już **dziewiąty polski wpis** – dzień wcześniej na listę trafiła **polska Wigilia**.",
     "zrodlo": "Polsat News, TVN24"
+  },
+  {
+    "id": 84,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-02",
+    "zdjecie": "highway traffic speed camera",
+    "emoji": "🚗",
+    "zajawka": "Na A2 ruszył *najdłuższy w Polsce* odcinkowy pomiar prędkości",
+    "tytul": "Kamery na 48 km autostrady A2",
+    "tekst": "Od północy z wtorku na środę na autostradzie A2 między **Skierniewicami a Pruszkowem** działa odcinkowy pomiar prędkości. Obejmuje **48 kilometrów** – to najdłuższy taki odcinek w kraju. Obowiązuje limit **70 km/h**, a kto pojedzie średnio szybciej, dostanie mandat.\n\nKontrola ma chronić kierowców i drogowców przy rozbudowie A2 – według ministra infrastruktury to odpowiedź na wypadki na budowach dróg. Wkrótce ma ruszyć drugi odcinek, od Strykowa do Łowicza. Rozbudowa trasy potrwa do 2028 roku.",
+    "zrodlo": "Polsat News, RMF FM"
   }
 ]

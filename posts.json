@@ -923,5 +923,17 @@
     "tytul": "Nowe fragmenty okrętu Waza",
     "tekst": "Archeolodzy ze sztokholmskiego **Muzeum Wraków** wypatrzyli na dnie Bałtyku nieznane dotąd części słynnego galeonu Waza. Pomógł im szczegółowy, trójwymiarowy model dna. Według badaczy to m.in. **deska z bocianiego gniazda** i fragment masztu, a obok leży skupisko drewna, które może pochodzić z tego samego okrętu.\n\nWaza zatonęła w 1628 r. kilka minut po wypłynięciu w pierwszy rejs. Wydobyto ją w 1961 r., a odtworzony w **98 proc.** okręt można dziś oglądać w muzeum. Nurkowania zaplanowano na początek 2027 r., a wydobycie – na wiosnę.",
     "zrodlo": "RMF FM, Wirtualna Polska (PAP)"
+  },
+  {
+    "id": 89,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-04",
+    "zdjecie": "nuclear research facility",
+    "emoji": "☢️",
+    "zajawka": "Wypadek w rosyjskim *ośrodku broni jądrowej* – zginęło *pięć osób*",
+    "tytul": "Śmiertelny wypadek w Sarowie",
+    "tekst": "W czwartek wieczorem w zamkniętym mieście Sarow w Rosji doszło do awarii w **Rosyjskim Federalnym Centrum Jądrowym** – ośrodku, który od 1946 r. pracuje nad bronią atomową. Według rosyjskiego ministerstwa ds. sytuacji nadzwyczajnych w zakładzie niezwiązanym z produkcją jądrową wybuchł pożar, a **zginęło pięciu pracowników**.\n\nWedług rosyjskich służb ogień nie objął materiałów rozszczepialnych, a **promieniowanie jest w normie**. Państwowa Agencja Atomistyki zapewnia, że w Polsce **nie ma zagrożenia**. Ośrodek jest objęty sankcjami UE i USA.",
+    "zrodlo": "TVN24, RMF FM, Polsat News, BBC"
   }
 ]

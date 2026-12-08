@@ -1031,5 +1031,17 @@
     "tytul": "Akcja ratunkowa dla żubrów",
     "tekst": "W poniedziałek przed południem **dziewięć żubrów** utknęło w grząskim, błotnistym terenie przy jeziorze Gniewosz w Nadleśnictwie Mirosławiec (woj. zachodniopomorskie). Na pomoc ruszyło **pięć zastępów straży z Wałcza**, trzy jednostki OSP, leśnicy i przyrodnicy. Do wyciągania zwierząt użyto lin i **ładowarki teleskopowej**.\n\nWedług strażaków i przyrodników akcja zakończyła się sukcesem: po 13.30 **wszystkie żubry** odeszły o własnych siłach. Służby apelują, by w podobnych sytuacjach nie ratować zwierząt na własną rękę, tylko wezwać pomoc.",
     "zrodlo": "RMF FM, Polsat News"
+  },
+  {
+    "id": 98,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-08",
+    "zdjecie": "nebula stars space",
+    "emoji": "🔭",
+    "zajawka": "Nowy teleskop NASA pokazał kosmos na zdjęciach z *10 mld pikseli*",
+    "tytul": "Pierwsze zdjęcia teleskopu Roman",
+    "tekst": "NASA pokazała pierwsze zdjęcia z **Kosmicznego Teleskopu Nancy Grace Roman**, wyniesionego na orbitę w sierpniu. Agencja zaprezentowała w poniedziałek w San Francisco **siedem obrazów** – m.in. Mgławicę Kariny, Mgławicę Oriona, Wielki Obłok Magellana i centrum Drogi Mlecznej. Według NASA największa z panoram ma **ponad 10 miliardów pikseli**.\n\nRoman widzi niebo z ostrością zbliżoną do Hubble’a, ale jednym ujęciem obejmuje obszar **około 100 razy większy**. Ma pomóc w badaniu ciemnej materii i ciemnej energii, a pełne obserwacje naukowe ruszą od stycznia. Dane z misji będą publicznie dostępne.",
+    "zrodlo": "RMF FM, BBC, UPI"
   }
 ]

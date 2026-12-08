@@ -1043,5 +1043,17 @@
     "tytul": "Pierwsze zdjęcia teleskopu Roman",
     "tekst": "NASA pokazała pierwsze zdjęcia z **Kosmicznego Teleskopu Nancy Grace Roman**, wyniesionego na orbitę w sierpniu. Agencja zaprezentowała w poniedziałek w San Francisco **siedem obrazów** – m.in. Mgławicę Kariny, Mgławicę Oriona, Wielki Obłok Magellana i centrum Drogi Mlecznej. Według NASA największa z panoram ma **ponad 10 miliardów pikseli**.\n\nRoman widzi niebo z ostrością zbliżoną do Hubble’a, ale jednym ujęciem obejmuje obszar **około 100 razy większy**. Ma pomóc w badaniu ciemnej materii i ciemnej energii, a pełne obserwacje naukowe ruszą od stycznia. Dane z misji będą publicznie dostępne.",
     "zrodlo": "RMF FM, BBC, UPI"
+  },
+  {
+    "id": 99,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-08",
+    "zdjecie": "smartphone chat dark",
+    "emoji": "🕵️",
+    "zajawka": "Chciał donosić Rosjanom, a pisał *z agentem ABW* – są *3 lata więzienia*",
+    "tytul": "Szpieg, który trafił na ABW",
+    "tekst": "Sąd Okręgowy w Bydgoszczy skazał 29-letniego Wiktora Ź. na **3 lata więzienia** za usiłowanie szpiegostwa na rzecz Rosji. Według prokuratury mężczyzna przez Telegram zgłosił chęć współpracy z rosyjskim wywiadem za pieniądze i przekazywał informacje m.in. o ochronie **zakładów chemicznych w Bydgoszczy**.\n\nNie wiedział, że po drugiej stronie siedział **funkcjonariusz ABW**, który podawał się za rosyjskiego oficera. Sąd odebrał mu też prawa publiczne na 4 lata. Wyrok jest **nieprawomocny**.",
+    "zrodlo": "TVN24, RMF FM"
   }
 ]

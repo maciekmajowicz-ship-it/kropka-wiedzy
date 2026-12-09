@@ -1079,5 +1079,17 @@
     "tytul": "Nie żyje Frank Miller",
     "tekst": "Zmarł **Frank Miller**, jeden z najważniejszych twórców komiksów w historii. Według jego brata Steve'a 69-letni artysta odszedł w niedzielę w **szpitalu w Nowym Jorku**, a przyczyną była miażdżycowa choroba układu krążenia.\n\nMiller odmienił wizerunek superbohaterów – jego **„Batman: Powrót Mrocznego Rycerza”** i historie o Daredevilu wprowadziły do komiksu mrok i dojrzałe opowieści. Autorskie serie **„Sin City” i „300”** doczekały się głośnych ekranizacji. Do końca pracował nad nowym albumem z serii „Sin City”.",
     "zrodlo": "TVN24, RMF FM, BBC"
+  },
+  {
+    "id": 102,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-09",
+    "zdjecie": "pharmacy medicine prescription",
+    "emoji": "💊",
+    "zajawka": "Recepty bez wiedzy pacjentów i *pół miliarda zł* strat NFZ – 14 zatrzymanych",
+    "tytul": "Wielka afera refundacyjna",
+    "tekst": "Prokuratura Krajowa poinformowała o rozbiciu grupy, która według śledczych wyłudzała z NFZ pieniądze za refundację drogich **maści, kremów i żeli**. Zatrzymano **14 osób**, m.in. lekarzy i właścicieli hurtowni farmaceutycznej. Szacowane straty mają przekraczać **500 mln zł**.\n\nWedług prokuratury grupa zdobywała numery PESEL pensjonariuszy **domów pomocy społecznej**, a lekarze wystawiali na nich recepty bez badania, czasem bez wiedzy pacjentów. Zarzuty postawione dotąd dotyczą ponad 27 mln zł, a śledztwo trwa.",
+    "zrodlo": "Polsat News, Wirtualna Polska"
   }
 ]

@@ -1103,5 +1103,17 @@
     "tytul": "Afera z ustawianiem meczów",
     "tekst": "Według śląskiej policji grupa miała manipulować przebiegiem lub wynikami **co najmniej 27 meczów piłkarskich** – 15 w Polsce i 12 w Finlandii. Zarzuty usłyszało już **20 osób**, wśród nich piłkarze grający dawniej w Ekstraklasie i zawodnicy futsalu. Zyski z zakładów bukmacherskich przekroczyły według śledczych **600 tys. zł**.\n\nŚledztwo ruszyło po zawiadomieniu PZPN w sprawie meczu II ligi z sierpnia 2025 r. Podejrzanym grozi do **8 lat więzienia**, a policja nie wyklucza kolejnych zatrzymań.",
     "zrodlo": "RMF FM, TVN24"
+  },
+  {
+    "id": 104,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-09",
+    "zdjecie": "hacker computer code",
+    "emoji": "💻",
+    "zajawka": "Hakerzy uderzyli w *pocztę, bank i supermarkety* w Australii",
+    "tytul": "Cyberatak paraliżuje Australię",
+    "tekst": "W środę Australię dotknęła fala cyberataków. Sieć **Woolworths** – największa sieć sklepów w kraju – wstrzymała sprzedaż internetową, a klienci **National Australia Bank** przez kilka godzin nie mieli dostępu do bankowości online. Woolworths już wcześniej przyznał, że hakerzy dostali się do bazy z danymi **14 mln klientów**.\n\nAustralia Post przeprosiła za wyciek danych 5 mln osób po innym ataku. Rząd zebrał się pilnie. Według szefa MSW Tony’ego Burke’a sztuczna inteligencja skróciła czas szukania luk w systemach **z 2,5 roku do 10 godzin**.",
+    "zrodlo": "RMF FM, TVN24, BBC"
   }
 ]

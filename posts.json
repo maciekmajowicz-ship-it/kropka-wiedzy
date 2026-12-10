@@ -1115,5 +1115,17 @@
     "tytul": "Cyberatak paraliżuje Australię",
     "tekst": "W środę Australię dotknęła fala cyberataków. Sieć **Woolworths** – największa sieć sklepów w kraju – wstrzymała sprzedaż internetową, a klienci **National Australia Bank** przez kilka godzin nie mieli dostępu do bankowości online. Woolworths już wcześniej przyznał, że hakerzy dostali się do bazy z danymi **14 mln klientów**.\n\nAustralia Post przeprosiła za wyciek danych 5 mln osób po innym ataku. Rząd zebrał się pilnie. Według szefa MSW Tony’ego Burke’a sztuczna inteligencja skróciła czas szukania luk w systemach **z 2,5 roku do 10 godzin**.",
     "zrodlo": "RMF FM, TVN24, BBC"
+  },
+  {
+    "id": 105,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-10",
+    "zdjecie": "luxury sports car",
+    "emoji": "🏎️",
+    "zajawka": "Ferrari i Porsche z kradzieży – CBŚP odzyskało auta za *15 mln zł*",
+    "tytul": "Rozbity gang luksusowych aut",
+    "tekst": "Policjanci z CBŚP rozbili zorganizowaną grupę, która według śledczych legalizowała w Polsce samochody **skradzione w Niemczech**. Zatrzymano **11 osób**, a zabezpieczono **27 luksusowych aut** wartych łącznie około **15 mln zł** – m.in. Ferrari, kilka Porsche 911, Dodge RAM i Alfę Romeo Giulię Quadrifoglio.\n\nWedług policji w autach przerabiano numery VIN, fałszowano dokumenty i rejestrowano je na podstawione osoby. Zatrzymani usłyszeli zarzuty m.in. udziału w grupie przestępczej i paserstwa, a pięciu z nich trafiło do aresztu. Sprawa ma charakter rozwojowy.",
+    "zrodlo": "Polsat News, RMF FM"
   }
 ]

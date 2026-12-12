@@ -1223,5 +1223,17 @@
     "tytul": "Fala cyberataków na linie lotnicze",
     "tekst": "Polska Grupa Lotnicza poinformowała o **cyberataku na zewnętrzną firmę** obsługującą reklamacje pasażerów PLL LOT. Według PGL przestępcy użyli przejętych danych logowania. W tych samych dniach wycieki zgłosiły też **Wizz Air, Ryanair i Jet2** – w przypadku Ryanaira chodzi o dane około **500 tys. pasażerów**.\n\nLinie zapewniają, że hasła i dane kart w większości przypadków są bezpieczne. Pasażerom radzą jednak zmienić hasła i uważać na **fałszywe maile i SMS-y** od oszustów podszywających się pod przewoźników.",
     "zrodlo": "RMF FM, Polsat News, TVN24, BBC"
+  },
+  {
+    "id": 114,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-12",
+    "zdjecie": "barcelona city skyline",
+    "emoji": "✈️",
+    "zajawka": "Po *9 latach na emigracji* wrócił do Hiszpanii i znów mówi o niepodległości",
+    "tytul": "Puigdemont wrócił do Katalonii",
+    "tekst": "W sobotę były premier Katalonii **Carles Puigdemont** wylądował w Barcelonie – pierwszy raz od **dziewięciu lat**. Wyjechał do Belgii jesienią 2017 roku, po referendum niepodległościowym, którego Madryt nie uznał. Teraz nie grozi mu areszt dzięki **amnestii**, którą w listopadzie zastosował wobec niego Sąd Najwyższy Hiszpanii.\n\nW katalońskim parlamencie powitano go z honorami, ale zabrakło obecnego premiera regionu. Puigdemont zapowiedział, że **nie rezygnuje z walki o niepodległość** Katalonii.",
+    "zrodlo": "RMF FM, WP, BBC"
   }
 ]

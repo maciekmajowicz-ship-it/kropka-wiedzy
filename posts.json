@@ -1211,5 +1211,17 @@
     "tytul": "Nie żyje Ethel Caterham",
     "tekst": "W czwartek w domu opieki w hrabstwie Surrey zmarła Brytyjka Ethel Caterham – najstarsza żyjąca osoba na świecie. Według Grupy Badań Gerontologicznych miała **117 lat i 111 dni**. Przeżyła **dwie wojny światowe** i sześciu monarchów, a samochód prowadziła jeszcze jako 97-latka.\n\nJej recepta na długie życie? Z nikim się nie kłócić, wysłuchać, a potem zrobić po swojemu. Najstarszą osobą na świecie jest teraz **Amerykanka Naomi Whitehead**, rocznik 1910. Rekord wszech czasów wciąż należy do Francuzki Jeanne Calment – **122 lata**.",
     "zrodlo": "Polsat News, RMF FM, TVN24"
+  },
+  {
+    "id": 113,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-12",
+    "zdjecie": "airplane laptop security",
+    "emoji": "✈️",
+    "zajawka": "Hakerzy zaatakowali *dostawcę LOT-u* – wycieki także w *Ryanair i Wizz Air*",
+    "tytul": "Fala cyberataków na linie lotnicze",
+    "tekst": "Polska Grupa Lotnicza poinformowała o **cyberataku na zewnętrzną firmę** obsługującą reklamacje pasażerów PLL LOT. Według PGL przestępcy użyli przejętych danych logowania. W tych samych dniach wycieki zgłosiły też **Wizz Air, Ryanair i Jet2** – w przypadku Ryanaira chodzi o dane około **500 tys. pasażerów**.\n\nLinie zapewniają, że hasła i dane kart w większości przypadków są bezpieczne. Pasażerom radzą jednak zmienić hasła i uważać na **fałszywe maile i SMS-y** od oszustów podszywających się pod przewoźników.",
+    "zrodlo": "RMF FM, Polsat News, TVN24, BBC"
   }
 ]

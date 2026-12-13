@@ -1235,5 +1235,17 @@
     "tytul": "Puigdemont wrócił do Katalonii",
     "tekst": "W sobotę były premier Katalonii **Carles Puigdemont** wylądował w Barcelonie – pierwszy raz od **dziewięciu lat**. Wyjechał do Belgii jesienią 2017 roku, po referendum niepodległościowym, którego Madryt nie uznał. Teraz nie grozi mu areszt dzięki **amnestii**, którą w listopadzie zastosował wobec niego Sąd Najwyższy Hiszpanii.\n\nW katalońskim parlamencie powitano go z honorami, ale zabrakło obecnego premiera regionu. Puigdemont zapowiedział, że **nie rezygnuje z walki o niepodległość** Katalonii.",
     "zrodlo": "RMF FM, WP, BBC"
+  },
+  {
+    "id": 115,
+    "typ": "news",
+    "region": "Z POLSKI",
+    "data": "2026-12-13",
+    "zdjecie": "laptop cyber security",
+    "emoji": "🔓",
+    "zajawka": "Hakerzy wykradli dane *30 tys. klientów* sieci JYSK",
+    "tytul": "Wyciek danych klientów JYSK",
+    "tekst": "Sieć sklepów z wyposażeniem domu JYSK poinformowała o wycieku danych. Nieuprawnione osoby dostały się do części sklepu internetowego przeznaczonej dla firm i pobrały dane **30 tysięcy klientów biznesowych**: imiona i nazwiska, adresy e-mail, **numery telefonów** oraz informacje z faktur.\n\nWedług firmy incydent wykryto **2 grudnia**, a zwykłych klientów robiących zakupy online sprawa nie dotyczy. JYSK zablokował dostęp do zaatakowanej części sklepu, zgłosił incydent odpowiednim organom i zaleca poszkodowanym **ostrożność wobec podejrzanych e-maili, SMS-ów i telefonów**.",
+    "zrodlo": "TVN24, RMF FM, PAP"
   }
 ]

@@ -1247,5 +1247,17 @@
     "tytul": "Wyciek danych klientów JYSK",
     "tekst": "Sieć sklepów z wyposażeniem domu JYSK poinformowała o wycieku danych. Nieuprawnione osoby dostały się do części sklepu internetowego przeznaczonej dla firm i pobrały dane **30 tysięcy klientów biznesowych**: imiona i nazwiska, adresy e-mail, **numery telefonów** oraz informacje z faktur.\n\nWedług firmy incydent wykryto **2 grudnia**, a zwykłych klientów robiących zakupy online sprawa nie dotyczy. JYSK zablokował dostęp do zaatakowanej części sklepu, zgłosił incydent odpowiednim organom i zaleca poszkodowanym **ostrożność wobec podejrzanych e-maili, SMS-ów i telefonów**.",
     "zrodlo": "TVN24, RMF FM, PAP"
+  },
+  {
+    "id": 116,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-14",
+    "zdjecie": "smartphone social media",
+    "emoji": "📵",
+    "zajawka": "Facebook, Instagram i WhatsApp *przestały działać* na całym świecie",
+    "tytul": "Globalna awaria aplikacji Meta",
+    "tekst": "W poniedziałek około **5 rano** użytkownicy w Polsce i na całym świecie zaczęli zgłaszać problemy z **Facebookiem, Messengerem, Instagramem i WhatsAppem**. Nie ładowały się posty, nie dało się wysyłać wiadomości ani zalogować. Według serwisu Downdetector awarię samego Instagrama zgłosiło w szczycie **ponad 33 tys. osób**.\n\nMeta przeprosiła za utrudnienia, a z czasem usługi zaczęły wracać do normy. Przyczyny nie podano. Na razie **nic nie wskazuje na cyberatak**. Kilka godzin wcześniej awarię miała też chmura Microsoftu.",
+    "zrodlo": "TVN24, Polsat News"
   }
 ]

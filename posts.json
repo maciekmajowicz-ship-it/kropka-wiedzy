@@ -1307,5 +1307,17 @@
     "tytul": "Wybuchy w Serbii. Trop prowadzi do GRU",
     "tekst": "Za serią eksplozji w fabryce materiałów wybuchowych w **Bariczu pod Belgradem** może stać **rosyjski wywiad wojskowy GRU** – tak ocenia wywiad USA. Podał to w sobotę dziennik „The New York Times”, powołując się na urzędników USA. W wybuchach z nocy z 11 na 12 grudnia zginęło **16 osób**, a ponad **1700 zostało rannych**.\n\nSerbskie władze nie podały dotąd oficjalnej przyczyny, ale nie wykluczają sabotażu. Serbia utrzymuje przyjazne relacje z Moskwą, choć według NYT jej fabryki przez pośredników zaopatrują w broń Ukrainę.",
     "zrodlo": "TVN24, RMF FM (za „The New York Times”)"
+  },
+  {
+    "id": 121,
+    "typ": "news",
+    "region": "ZE ŚWIATA",
+    "data": "2026-12-20",
+    "zdjecie": "bridge sea night",
+    "emoji": "🌉",
+    "zajawka": "Most Krymski znów zaatakowany – według Rosjan *ponad 200 dronów i rakiet*",
+    "tytul": "Kolejny atak na Most Krymski",
+    "tekst": "W niedzielę rano szef rosyjskich władz okupacyjnych Krymu przekazał, że Ukraina **ponownie zaatakowała Most Krymski**, łączący półwysep z Rosją. Według niego w stronę przeprawy wystrzelono **ponad 200 dronów i rakiet**, a ruch przez most został **wstrzymany**.\n\nMedia podają, że przestały kursować pociągi między Kerczem a Tamaniem. Rosja nie poinformowała o ewentualnych zniszczeniach, a ukraińskie władze nie skomentowały doniesień. Most był już wielokrotnie celem ataków od początku wojny.",
+    "zrodlo": "RMF FM, Polsat News, TVN24"
   }
 ]
